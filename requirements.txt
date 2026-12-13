@@ -1,0 +1,11 @@
+# Python 3.13; versions used for the paper
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+statsmodels==0.15.0
+xgboost==3.4.1
+shap==0.54.1
+mord==0.7
+matplotlib
+pillow
