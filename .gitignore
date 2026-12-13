@@ -1,0 +1,7 @@
+data/raw/
+out/
+figures/out/
+figures/diagrams/out/
+__pycache__/
+*.pyc
+.DS_Store
