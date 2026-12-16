@@ -7,13 +7,13 @@ The code reproduces the three evaluations:
 
 - **E1** – recall-severity classification on openFDA Drug Enforcement Reports (4,738 recall events), with rule and
   text baselines, ordinal logistic regression, random forest and XGBoost, bootstrap intervals, SHAP explanations and a
-  faithfulness test (Section 8, Tables 9–10, Fig. 6–7).
+  faithfulness test (Section 8, Tables 8–9, Figs 6–7).
 - **Section 8.7** – disruption and price signals: recalls and later shortages, late deliveries (USAID) and price
   anomalies (NADAC).
 - **E2** – a simulated four-tier supply network with known ground truth, comparing a permissioned ledger with siloed
-  records, bilateral DSCSA-style exchange and central databases (Section 9, Tables 11–13, Fig. 8).
+  records, bilateral DSCSA-style exchange and central databases (Section 9, Tables 10–11, Fig. 8).
 - **E3** – all three layers together: alerts pass through a review queue, and real FDA recalls are replayed through a
-  weekly review meeting (Section 10, Tables 14–15, Fig. 9).
+  weekly review meeting (Section 10, Table 12, Fig. 9).
 
 ## Repository layout
 
