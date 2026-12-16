@@ -1,4 +1,4 @@
-"""E2 simulation testbed for the XB-DG paper (Section 8.3).
+"""E2 simulation testbed for the XB-DG paper (Section 9).
 
 A discrete-event simulation of a three-echelon pharmaceutical network (manufacturers -> distributors -> dispensers)
 moving serialised units. Six scenarios with known ground truth are injected (S1 counterfeit insertion, S2 diversion,
