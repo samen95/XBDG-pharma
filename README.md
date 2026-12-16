@@ -1,7 +1,7 @@
 # XB-DG: explainable, blockchain-enabled data governance for pharmaceutical supply chains
 
 Replication code for the paper *An explainable, blockchain-enabled data governance framework for pharmaceutical
-supply chains: evaluation with FDA recall data and simulation* (submitted to Health Care Management Science).
+supply chains: evaluation with FDA recall data and simulation* .
 
 The code reproduces the three evaluations:
 
