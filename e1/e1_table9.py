@@ -1,4 +1,4 @@
-"""Full Table 9 rows (all metrics, bootstrap intervals) for the two new baselines. Usage: python e1_table9.py <e1_out_dir>"""
+"""Full Table 8 rows (all metrics, bootstrap intervals) for the two new baselines. Usage: python e1_table9.py <e1_out_dir>"""
 import sys, os, json
 import numpy as np
 OUTDIR = sys.argv[1]
